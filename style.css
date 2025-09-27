@@ -1,0 +1,42 @@
+.a1{
+    background-color: brown;
+   
+}
+
+.a2{
+    color: white;
+    background-color: aqua;
+    text-align: center;
+    font-size: 24px;
+}
+
+.a3{
+    background-color: bisque;
+
+
+}
+
+
+.a5{
+    width: 100px;
+    height: 100px;
+    padding-top: 5px;
+}
+
+
+.a4{
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: white;
+    width: 400px;
+    height: 300px;
+    text-align: center;
+    margin: 10px;
+}
+
+
+.q7{
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
